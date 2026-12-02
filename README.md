@@ -11,7 +11,7 @@ Kelas : Pemrograman Berbasis Web B
 
 ### Fundamental of Assistant Web Developer
 
-<img width="1110" height="783" alt="Cuplikan layar 2026-12-01 204224" src="https://github.com/user-attachments/assets/255f81df-4ff2-47f3-809d-1a5d8c26684d" /> 
+<img width="847" height="574" alt="Cuplikan layar 2026-12-01 204224" src="https://github.com/user-attachments/assets/b3239083-bcf4-40ba-8c14-c851928a57ab" /> 
 [Sertifikat_MUHAMMAD RAFIAN AKMAL PANGESTU_Intermediate Assistant Web Developer - DEX - Universitas Jember.pdf](https://github.com/user-attachments/files/35695497/Sertifikat_MUHAMMAD.RAFIAN.AKMAL.PANGESTU_Intermediate.Assistant.Web.Developer.-.DEX.-.Universitas.Jember.pdf)
 
 
